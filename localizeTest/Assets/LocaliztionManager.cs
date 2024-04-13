@@ -6,9 +6,9 @@ using TMPro;
 using System;
 
 [DefaultExecutionOrder(-10)]
-public class CVSReader : MonoBehaviour
+public class LocaliztionManager : MonoBehaviour
 {
-    static public CVSReader _instance;
+    static public LocaliztionManager _instance;
     public enum langurageSelect
     {
         en,
@@ -18,6 +18,7 @@ public class CVSReader : MonoBehaviour
     [SerializeField] TextAsset csvfile;
     string fileName = "localizationTabel";
     [SerializeField] List<string[]> ui_textData = new List<string[]>();
+    public List<string[]> UI_Data => ui_textData;
     [SerializeField] langurageSelect langurage = langurageSelect.en;
     public langurageSelect Langurage => langurage;
 
@@ -32,8 +33,7 @@ public class CVSReader : MonoBehaviour
     {
         _instance = this;
         string filePath = Application.dataPath + "/" + fileName + ".csv";
-        //csvfile = Resources.Load("localizationTabel"); // ResoucesÏÂ¤ÎCSVÕi¤ßÞz¤ß
-
+        //csvfile = Resources.Load("localizationTabel");
         StreamReader reader = new StreamReader(filePath);
 
         while (reader.Peek() != -1)
@@ -41,10 +41,7 @@ public class CVSReader : MonoBehaviour
             string line = reader.ReadLine();
             ui_textData.Add(line.Split(','));
         }
-
-        Debug.Log(ui_textData[1][0]);
         reader.Close();
-        // onLangurageChanged?.Invoke();
         ChangeLangurage(0);
     }
 
@@ -71,8 +68,6 @@ public class CVSReader : MonoBehaviour
                 break;
         }
         onLangurageChanged?.Invoke();
-
-
     }
 
     public void ShowText()
@@ -110,7 +105,5 @@ public class CVSReader : MonoBehaviour
 
             return "Can't find the text data!";
         }
-
-
     }
 }
