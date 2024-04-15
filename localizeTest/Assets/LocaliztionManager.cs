@@ -9,7 +9,7 @@ using System;
 public class LocaliztionManager : MonoBehaviour
 {
     static public LocaliztionManager _instance;
-    public enum langurageSelect
+    public enum languageSelect
     {
         en,
         ja
@@ -19,8 +19,8 @@ public class LocaliztionManager : MonoBehaviour
     string fileName = "localizationTabel";
     [SerializeField] List<string[]> ui_textData = new List<string[]>();
     public List<string[]> UI_Data => ui_textData;
-    [SerializeField] langurageSelect langurage = langurageSelect.en;
-    public langurageSelect Langurage => langurage;
+    [SerializeField] languageSelect language = languageSelect.en;
+    public languageSelect Language => language;
 
     public List<TMP_FontAsset> fontAssets = new List<TMP_FontAsset>();
     public TMP_FontAsset CurrentFont { get; private set; }
@@ -50,19 +50,19 @@ public class LocaliztionManager : MonoBehaviour
         switch (index)
         {
             case 0:
-                langurage = langurageSelect.en;
+                language = languageSelect.en;
                 currentColumn = index + 1;
                 ChangeFont(index);
                 break;
             case 1:
-                langurage = langurageSelect.ja;
+                language = languageSelect.ja;
                 currentColumn = index + 1;
                 ChangeFont(index);
                 break;
             case 2:
                 break;
             default:
-                langurage = langurageSelect.en;
+                language = languageSelect.en;
                 currentColumn = index + 1;
                 ChangeFont(index);
                 break;
@@ -73,12 +73,11 @@ public class LocaliztionManager : MonoBehaviour
     public void ShowText()
     {
 
-        switch (langurage)
-        {
-            case langurageSelect.en:
+        switch (language) { 
+            case languageSelect.en:
                 Debug.Log(ui_textData[1][2]);
                 break;
-            case langurageSelect.ja:
+            case languageSelect.ja:
                 Debug.Log(ui_textData[1][1]);
                 break;
             default:

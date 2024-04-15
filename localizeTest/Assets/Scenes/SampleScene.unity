@@ -949,6 +949,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   uiName: 
   dataIndex: 2
+  searchDataByName: 0
 --- !u!114 &962785415
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1495,6 +1496,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   uiName: 
   dataIndex: 1
+  searchDataByName: 0
 --- !u!1 &1570979170
 GameObject:
   m_ObjectHideFlags: 0
@@ -1845,6 +1847,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   uiName: gender
   dataIndex: 3
+  searchDataByName: 1
 --- !u!114 &1690995318
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2122,6 +2125,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   uiName: weapon
   dataIndex: 3
+  searchDataByName: 0
 --- !u!114 &1804787373
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2393,7 +2397,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   csvfile: {fileID: 4900000, guid: 645cd45e87d35d84fade7caaf205b03f, type: 3}
-  langurage: 0
+  language: 0
   fontAssets:
   - {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   - {fileID: 11400000, guid: 83c1181390cc4b749aa6dd7a61daab5f, type: 2}
