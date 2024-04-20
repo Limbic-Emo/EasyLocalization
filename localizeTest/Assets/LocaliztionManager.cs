@@ -24,14 +24,19 @@ public class LocaliztionManager : MonoBehaviour
 
     public List<TMP_FontAsset> fontAssets = new List<TMP_FontAsset>();
     public TMP_FontAsset CurrentFont { get; private set; }
-
-
     public int currentColumn { get; private set; }
 
-    public event Action onLangurageChanged;
+    internal event Action onLangurageChanged;
     private void Awake()
     {
-        _instance = this;
+        if (_instance==null)
+        {
+            _instance = this;
+        }
+        else
+        {
+            Destroy(_instance);
+        }
         string filePath = Application.dataPath + "/" + fileName + ".csv";
         //csvfile = Resources.Load("localizationTabel");
         StreamReader reader = new StreamReader(filePath);
@@ -42,11 +47,16 @@ public class LocaliztionManager : MonoBehaviour
             ui_textData.Add(line.Split(','));
         }
         reader.Close();
-        ChangeLangurage(0);
+        ChangeLanguage(0);
     }
 
-    public void ChangeLangurage(int index)
+    /// <summary>
+    /// Change Language by drop down select
+    /// </summary>
+    /// <param name="index">your language number</param>
+    public void ChangeLanguage(int index)
     {
+        //add you language and function here
         switch (index)
         {
             case 0:
@@ -70,9 +80,11 @@ public class LocaliztionManager : MonoBehaviour
         onLangurageChanged?.Invoke();
     }
 
+    /// <summary>
+    /// Debug function
+    /// </summary>
     public void ShowText()
-    {
-
+    {        
         switch (language) { 
             case languageSelect.en:
                 Debug.Log(ui_textData[1][2]);
@@ -83,7 +95,6 @@ public class LocaliztionManager : MonoBehaviour
             default:
                 break;
         }
-
     }
 
     void ChangeFont(int index)
@@ -101,7 +112,6 @@ public class LocaliztionManager : MonoBehaviour
         }
         catch (Exception)
         {
-
             return "Can't find the text data!";
         }
     }
