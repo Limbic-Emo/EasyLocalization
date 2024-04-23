@@ -16,7 +16,7 @@ public class LocaliztionManager : MonoBehaviour
     }
 
     [SerializeField] TextAsset csvfile;
-    string fileName = "localizationTabel";
+   const string fileName = "localizationTabel";
     [SerializeField] List<string[]> ui_textData = new List<string[]>();
     public List<string[]> UI_Data => ui_textData;
     [SerializeField] languageSelect language = languageSelect.en;
