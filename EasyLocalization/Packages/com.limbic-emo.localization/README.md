@@ -19,7 +19,8 @@ A lightweight CSV-based localization package for Unity by **Limbic-Emo** that su
 In Unity, open **Window > Package Manager**, click **`+`**:
 
 - **From Disk**: Choose **Add package from disk...** and select `package.json`.
-- **From Git URL**: Choose **Add package from git URL...** and enter your repository URL (e.g. `https://github.com/Limbic-Emo/EasyLocalization.git?path=/Packages/com.limbic-emo.localization`).
+- **From Git URL**: Choose **Add package from git URL...** and enter:
+  `https://github.com/JackMikky/EasyLocalization.git?path=/EasyLocalization/Packages/com.limbic-emo.localization#v1.0.0`
 
 ## Quick Start
 
