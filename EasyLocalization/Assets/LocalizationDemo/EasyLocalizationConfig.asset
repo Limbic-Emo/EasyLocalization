@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69ef4e3339eb30b4e9bd7449da909fe3, type: 3}
+  m_Name: EasyLocalizationConfig
+  m_EditorClassIdentifier: LimbicEmo.Localization.Runtime::LimbicEmo.Localization.EasyLocalizationConfig
+  csvTables:
+  - {fileID: 4900000, guid: 73690124715aa6f4d9ad85d5d70becd5, type: 3}
+  spriteTables:
+  - {fileID: 11400000, guid: b4b97c1fd49e0ee438d0a0668c02d287, type: 2}
+  languages:
+  - code: en
+    displayName: English
+    systemLanguage: 10
+    tmpFont: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
+    legacyFont: {fileID: 12800000, guid: e3265ab4bf004d28a9537516768c1c75, type: 3}
+  - code: ja
+    displayName: "\u65E5\u672C\u8A9E"
+    systemLanguage: 22
+    tmpFont: {fileID: 11400000, guid: eeb7780169769d44099b1e6a35a671ab, type: 2}
+    legacyFont: {fileID: 12800000, guid: 95474d9d8fc732440b4943d2accb3e30, type: 3}
+  - code: zh-CN
+    displayName: "\u7B80\u4F53\u4E2D\u6587"
+    systemLanguage: 40
+    tmpFont: {fileID: 11400000, guid: 642efbd6a29df0e4089f94c22ec9f38f, type: 2}
+    legacyFont: {fileID: 12800000, guid: a1b2c3d4e5f647089a0b1c2d3e4f5a03, type: 3}
+  defaultLanguageIndex: 0
+  autoDetectSystemLanguage: 0
+  saveLanguagePreference: 0
+  playerPrefsKey: LimbicEmo.EasyLocalization.Language

@@ -1,0 +1,31 @@
+{
+  "name": "com.limbic-emo.localization",
+  "version": "1.0.0",
+  "displayName": "Limbic-Emo EasyLocalization",
+  "description": "Lightweight CSV-based localization package for Unity supporting TextMeshPro (TMP_Text), Legacy uGUI Text, and localized Images/Sprites with built-in Editor tools.",
+  "unity": "2021.3",
+  "keywords": [
+    "localization",
+    "i18n",
+    "csv",
+    "tmp",
+    "textmeshpro",
+    "ugui",
+    "sprite",
+    "image"
+  ],
+  "author": {
+    "name": "Limbic-Emo"
+  },
+  "dependencies": {
+    "com.unity.ugui": "1.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "Basic Demo",
+      "description": "Side-by-side demo showing TMP_Text and Legacy Text localization, font switching, and formatted arguments.",
+      "path": "Samples~/BasicDemo"
+    }
+  ]
+}
+

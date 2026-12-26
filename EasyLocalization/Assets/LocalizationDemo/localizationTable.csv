@@ -1,0 +1,11 @@
+key,en,ja,zh-CN
+title,EasyLocalization Demo,EasyLocalization ローカライズデモ,EasyLocalization 本地化演示
+subtitle,"Unified TMP & Legacy Text, CSV-driven","TMP・旧Text両対応、CSVベース","同时支持 TMP 与旧版 Text，CSV 驱动"
+col_tmp,TextMeshPro (TMP_Text),TextMeshPro (TMP_Text),TextMeshPro (TMP_Text)
+col_legacy,Legacy UI Text (UnityEngine.UI.Text),旧 UI Text (UnityEngine.UI.Text),旧版 UI Text (UnityEngine.UI.Text)
+name,Name: Fish,名前：お魚,名称：小鱼
+age,Age: 12,年齢：十二,年龄：12
+weapon,Weapon: Knife,武器：カタナ,武器：太刀
+gender,Gender: Male,性別：男,性别：男
+money,Gold: {0} G,所持金：{0} 円,金币：{0} 金币
+font_only_hint,Font-only component below:,フォントのみ切替の例：,仅切换字体组件示例：

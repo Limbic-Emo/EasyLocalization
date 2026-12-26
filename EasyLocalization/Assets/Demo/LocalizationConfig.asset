@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef6478efa2aa88244a03e23592f53d50, type: 3}
+  m_Name: LocalizationConfig
+  m_EditorClassIdentifier: LimbicEmo.Localization.Runtime::LimbicEmo.Localization.LocalizationConfig
+  csvTables:
+  - {fileID: 0}
+  - {fileID: 4900000, guid: 2ced923cf6026704bab8209623ec2a3d, type: 3}
+  spriteTables:
+  - {fileID: 11400000, guid: c77915398180455418809c5926603dde, type: 2}
+  languages:
+  - code: en
+    displayName: English
+    systemLanguage: 10
+    tmpFont: {fileID: 0}
+    legacyFont: {fileID: 0}
+  - code: ja
+    displayName: "\u65E5\u672C\u8A9E"
+    systemLanguage: 22
+    tmpFont: {fileID: 0}
+    legacyFont: {fileID: 0}
+  defaultLanguageIndex: 0
+  autoDetectSystemLanguage: 0
+  saveLanguagePreference: 1
+  playerPrefsKey: LimbicEmo.Localization.Language
