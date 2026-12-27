@@ -24,6 +24,9 @@ namespace LimbicEmo.Localization
         private readonly Dictionary<string, LocalizedSpriteEntry> _spriteEntries =
             new Dictionary<string, LocalizedSpriteEntry>(StringComparer.Ordinal);
         private readonly List<string> _allSpriteKeys = new List<string>();
+        private readonly Dictionary<string, LocalizedAudioEntry> _audioEntries =
+            new Dictionary<string, LocalizedAudioEntry>(StringComparer.Ordinal);
+        private readonly List<string> _allAudioKeys = new List<string>();
 
         private bool _initialized;
 
@@ -42,6 +45,7 @@ namespace LimbicEmo.Localization
 
         public IReadOnlyList<string> AllKeys => _allKeys;
         public IReadOnlyList<string> AllSpriteKeys => _allSpriteKeys;
+        public IReadOnlyList<string> AllAudioKeys => _allAudioKeys;
         public IReadOnlyList<string> LanguageCodes => _languageCodes;
 
         public event Action OnLanguageChanged;
@@ -94,6 +98,7 @@ namespace LimbicEmo.Localization
 
             LoadTables();
             LoadSpriteTables();
+            LoadAudioTables();
             _initialized = true;
 
             int startupIndex = ResolveStartupLanguageIndex();
@@ -236,6 +241,40 @@ namespace LimbicEmo.Localization
             return sprite != null;
         }
 
+        public AudioClip GetAudioClip(string key)
+        {
+            TryGetAudioClip(key, out AudioClip clip);
+            return clip;
+        }
+
+        public bool TryGetAudioClip(string key, out AudioClip clip)
+        {
+            clip = null;
+            if (string.IsNullOrEmpty(key))
+            {
+                return false;
+            }
+
+            if (!_initialized && config != null)
+            {
+                Initialize(config);
+            }
+
+            if (!_audioEntries.TryGetValue(key, out LocalizedAudioEntry entry) || entry == null)
+            {
+                return false;
+            }
+
+            clip = entry.GetClip(CurrentLanguageCode);
+            if (clip == null && config != null && config.languages != null && config.languages.Count > 0)
+            {
+                int defIdx = Mathf.Clamp(config.defaultLanguageIndex, 0, config.languages.Count - 1);
+                clip = entry.GetExactClip(config.languages[defIdx].code);
+            }
+
+            return clip != null;
+        }
+
         private void SetLanguage(int index, bool savePreference)
         {
             int count = LanguageCount;
@@ -375,6 +414,42 @@ namespace LimbicEmo.Localization
                         string cellValue = col < row.Length ? row[col] : string.Empty;
                         _tablesByLanguage[langCode][key] = cellValue;
                     }
+                }
+            }
+        }
+
+        private void LoadAudioTables()
+        {
+            _audioEntries.Clear();
+            _allAudioKeys.Clear();
+
+            if (config == null || config.audioTables == null)
+            {
+                return;
+            }
+
+            for (int t = 0; t < config.audioTables.Count; t++)
+            {
+                EasyLocalizationAudioTable table = config.audioTables[t];
+                if (table == null || table.entries == null)
+                {
+                    continue;
+                }
+
+                for (int i = 0; i < table.entries.Count; i++)
+                {
+                    LocalizedAudioEntry entry = table.entries[i];
+                    if (entry == null || string.IsNullOrEmpty(entry.key))
+                    {
+                        continue;
+                    }
+
+                    string trimmedKey = entry.key.Trim();
+                    if (!_audioEntries.ContainsKey(trimmedKey))
+                    {
+                        _allAudioKeys.Add(trimmedKey);
+                    }
+                    _audioEntries[trimmedKey] = entry;
                 }
             }
         }
