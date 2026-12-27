@@ -9,3 +9,6 @@ weapon,Weapon: Knife,武器：カタナ,武器：太刀
 gender,Gender: Male,性別：男,性别：男
 money,Gold: {0} G,所持金：{0} 円,金币：{0} 金币
 font_only_hint,Font-only component below:,フォントのみ切替の例：,仅切换字体组件示例：
+voice_hint,Localized voice-over (AudioClip):,ローカライズされた音声 (AudioClip)：,本地化语音 (AudioClip)：
+voice_play,Play Voice,音声を再生,播放语音
+voice_line,"Hello! Welcome to EasyLocalization.","こんにちは！EasyLocalizationへようこそ。","你好！欢迎使用 EasyLocalization。"

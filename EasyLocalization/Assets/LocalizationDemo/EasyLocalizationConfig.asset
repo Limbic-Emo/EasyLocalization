@@ -16,6 +16,8 @@ MonoBehaviour:
   - {fileID: 4900000, guid: 73690124715aa6f4d9ad85d5d70becd5, type: 3}
   spriteTables:
   - {fileID: 11400000, guid: b4b97c1fd49e0ee438d0a0668c02d287, type: 2}
+  audioTables:
+  - {fileID: 11400000, guid: 09b20c9e9c73db74f8ab7809f6ac54e1, type: 2}
   languages:
   - code: en
     displayName: English

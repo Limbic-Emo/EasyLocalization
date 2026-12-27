@@ -41,6 +41,9 @@ namespace LimbicEmo.Localization
         [Tooltip("One or more EasyLocalizationSpriteTable assets for localized Images / RawImages / SpriteRenderers.")]
         public List<EasyLocalizationSpriteTable> spriteTables = new List<EasyLocalizationSpriteTable>();
 
+        [Tooltip("One or more EasyLocalizationAudioTable assets for localized AudioClips (voice-overs, BGM, SFX).")]
+        public List<EasyLocalizationAudioTable> audioTables = new List<EasyLocalizationAudioTable>();
+
         [Header("Languages")]
         public List<LanguageEntry> languages = new List<LanguageEntry>
         {
