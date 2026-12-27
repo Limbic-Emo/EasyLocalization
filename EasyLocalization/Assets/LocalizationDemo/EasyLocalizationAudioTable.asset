@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb1954ad0255e7b4eab37b4d76acb260, type: 3}
+  m_Name: EasyLocalizationAudioTable
+  m_EditorClassIdentifier: LimbicEmo.Localization.Runtime::LimbicEmo.Localization.EasyLocalizationAudioTable
+  entries:
+  - key: demo.voice
+    fallbackClip: {fileID: 8300000, guid: 38d28f698a373bc468a3562f756fa73b, type: 3}
+    variants:
+    - languageCode: en
+      clip: {fileID: 8300000, guid: 38d28f698a373bc468a3562f756fa73b, type: 3}
+    - languageCode: ja
+      clip: {fileID: 8300000, guid: 60919cd5a5537c541922251399ab1b37, type: 3}
+    - languageCode: zh-CN
+      clip: {fileID: 8300000, guid: 2ce79b3540d28cc4989d04e5fdcbcaa1, type: 3}
