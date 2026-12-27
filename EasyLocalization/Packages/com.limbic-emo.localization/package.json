@@ -1,6 +1,6 @@
 {
   "name": "com.limbic-emo.localization",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "displayName": "Limbic-Emo EasyLocalization",
   "description": "Lightweight CSV-based localization package for Unity supporting TextMeshPro (TMP_Text), Legacy uGUI Text, localized Images/Sprites, and localized AudioClips with built-in Editor tools.",
   "unity": "2021.3",
