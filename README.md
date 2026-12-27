@@ -28,16 +28,16 @@ Open **Window > Package Manager**, click **`+`**, and choose one of the followin
 
 - **GitHub (pinned to `v1.0.0`)**:
   ```text
-  https://github.com/JackMikky/EasyLocalization.git?path=/EasyLocalization/Packages/com.limbic-emo.localization#v1.0.0
+  https://github.com/Limbic-Emo/EasyLocalization.git?path=/EasyLocalization/Packages/com.limbic-emo.localization#v1.0.0
   ```
 - **GitHub (latest `main`)**:
   ```text
-  https://github.com/JackMikky/EasyLocalization.git?path=/EasyLocalization/Packages/com.limbic-emo.localization
+  https://github.com/Limbic-Emo/EasyLocalization.git?path=/EasyLocalization/Packages/com.limbic-emo.localization
   ```
 
 ### 2. Add package from tarball (`.tgz`)
 
-Download `com.limbic-emo.localization-1.0.0.tgz` from [Releases](https://github.com/JackMikky/EasyLocalization/releases), then select **Add package from tarball...** in Unity Package Manager.
+Download `com.limbic-emo.localization-1.0.0.tgz` from [Releases](https://github.com/Limbic-Emo/EasyLocalization/releases), then select **Add package from tarball...** in Unity Package Manager.
 
 ### 3. Add package from disk
 

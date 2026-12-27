@@ -22,7 +22,7 @@ In Unity, open **Window > Package Manager**, click **`+`**:
 
 - **From Disk**: Choose **Add package from disk...** and select `package.json`.
 - **From Git URL**: Choose **Add package from git URL...** and enter:
-  `https://github.com/JackMikky/EasyLocalization.git?path=/EasyLocalization/Packages/com.limbic-emo.localization#v1.0.0`
+  `https://github.com/Limbic-Emo/EasyLocalization.git?path=/EasyLocalization/Packages/com.limbic-emo.localization#v1.0.0`
 
 ## Quick Start
 
